@@ -1,4 +1,5 @@
 package mail.mailclient.network;
 
-public class Command {
+public enum Command {
+    AUTH, FETCH_NEW, SEND, DELETE
 }

@@ -1,4 +1,5 @@
 package mail.mailclient.network;
 
-public class Status {
+public enum Status {
+    OK, ERROR
 }
