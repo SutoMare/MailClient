@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="mail.mailclient.controller.ComposeController"
+      spacing="10" prefWidth="520" prefHeight="420">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+
+    <Label text="Destinatari (separati da virgola o punto e virgola):"/>
+    <TextField fx:id="recipientsField" promptText="bob@mia.mail.com, charlie@mia.mail.com"/>
+
+    <Label text="Oggetto:"/>
+    <TextField fx:id="topicField" promptText="Oggetto del messaggio"/>
+
+    <Label text="Testo:"/>
+    <TextArea fx:id="bodyArea" wrapText="true" VBox.vgrow="ALWAYS"/>
+
+    <Label fx:id="errorLabel" wrapText="true" style="-fx-text-fill: #c62828;"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="cancelButton" text="Annulla" onAction="#onCancel"/>
+        <Button fx:id="sendButton" text="Invia" defaultButton="true" onAction="#onSend"/>
+    </HBox>
+</VBox>
